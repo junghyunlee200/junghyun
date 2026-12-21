@@ -1,0 +1,47 @@
+{
+  "document_type": "부서 비품 및 소모품 신청 현황",
+  "department": "경영지원팀",
+  "base_date": "미기재",
+  "requests": [
+    {
+      "request_id": "REQ-2026-001",
+      "requester": "김민수 프로",
+      "team": "기획1팀",
+      "item": "무선 프리젠터",
+      "quantity": 2,
+      "requested_at": "어제 오전",
+      "status": "승인완료",
+      "note": "다음 주 외부 세미나용"
+    },
+    {
+      "request_id": "REQ-2026-002",
+      "requester": "이지은 책임",
+      "team": "인사교육팀",
+      "item": "A4 복사용지 (박스)",
+      "quantity": 5,
+      "requested_at": "2026-12-10",
+      "status": "확인필요",
+      "note": "창고 재고 수량 확인 후 출고 예정"
+    },
+    {
+      "request_id": "REQ-2026-003",
+      "requester": "박준호 선임",
+      "team": "품질혁신팀",
+      "item": "회의실용 C타입 멀티허브",
+      "quantity": 3,
+      "requested_at": "지난주 말",
+      "status": "보류",
+      "note": "예산 잔액 및 기존 여분 여부 미정"
+    },
+    {
+      "request_id": "REQ-2026-004",
+      "requester": "최수진 프로",
+      "team": "총무운영팀",
+      "item": "방문객용 명찰 케이스",
+      "quantity": 30,
+      "requested_at": "오늘 중",
+      "status": "진행중",
+      "note": "업체 견적서 회신 대기"
+    }
+  ]
+}
