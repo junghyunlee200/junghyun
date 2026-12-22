@@ -1,0 +1,4 @@
+interface:
+  display_name: "시설관리팀 작업 안내 공지"
+  short_description: "작업·점검·공사 메모를 직원 공지로 작성"
+  default_prompt: "$notice-writer를 사용하여 작업 메모를 직원 공지로 작성해 줘."
