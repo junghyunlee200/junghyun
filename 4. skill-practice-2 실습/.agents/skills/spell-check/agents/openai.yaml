@@ -1,0 +1,4 @@
+interface:
+  display_name: "맞춤법·띄어쓰기 검토"
+  short_description: "원본을 유지하고 맞춤법과 띄어쓰기 교정안을 표로 제시"
+  default_prompt: "$spell-check 스킬로 이 문서의 맞춤법과 띄어쓰기를 검토해줘."
